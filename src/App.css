@@ -1,38 +1,208 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+  background-color: #f9faf9;
+  line-height: 1.6;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.app-wrapper {
   display: flex;
   flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header & Navigation */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 16px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
-.App-link {
-  color: #61dafb;
+.brand-logo {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #495e57;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333333;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: #495e57;
+}
+
+/* Hero Section */
+.hero-section {
+  background-color: #495e57;
+  color: #ffffff;
+  padding: 48px 0;
+}
+
+.hero-text h1 {
+  color: #f4ce14;
+  font-size: 2.5rem;
+  line-height: 1.1;
+}
+
+.hero-text h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.hero-text p {
+  max-width: 560px;
+  color: #edefee;
+}
+
+/* Booking Section & Form */
+main {
+  flex: 1;
+}
+
+.booking-section {
+  padding: 40px 0;
+}
+
+.booking-container {
+  max-width: 540px;
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.booking-container h2 {
+  color: #495e57;
+  margin-bottom: 6px;
+}
+
+.section-subtitle {
+  color: #555555;
+  font-size: 0.95rem;
+  margin-bottom: 22px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #333333;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: 2px solid #495e57;
+  border-color: #495e57;
+}
+
+.error-msg {
+  color: #b91c1c;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.submit-btn {
+  margin-top: 8px;
+  padding: 12px 18px;
+  background-color: #f4ce14;
+  color: #333333;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #e2bd0d;
+}
+
+/* Confirmation Card */
+.confirmation-card {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: #ecfdf5;
+  border: 1px solid #10b981;
+  border-radius: 8px;
+  color: #065f46;
+}
+
+.confirmation-card h3 {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #495e57;
+  color: #edefee;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .hero-text h1 {
+    font-size: 2rem;
   }
-  to {
-    transform: rotate(360deg);
+  .booking-container {
+    padding: 20px;
   }
 }
